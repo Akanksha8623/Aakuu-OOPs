@@ -24,7 +24,7 @@ N1 = int(input("Enter a Radius :"))
 c1 = Circle(5)
 c_area = c1.area()
 c_perimeter =  c1.perimeter()
-print("Area of Circle is :",c_area)
+print("Area of Circle is :",round(c_area, 2))
 print("Perimeter of Circle is :",c_perimeter)
 
     

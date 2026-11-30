@@ -1,3 +1,4 @@
+#simple person class
 class Person:
     dept = "AIML"
     def __init__(self,name,age):
